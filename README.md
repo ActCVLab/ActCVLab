@@ -5,7 +5,7 @@ ActCVLab focuses on computer vision, remote sensing technology, and multi-source
 
 ## ⚡ Recent Publications:
 > `*` denotes corresponding author.
-* Qiu Z, Xiang Y, Chen L*, et al. FocusFormer: Progressive Focus Attention for Camouflaged Object Detection[J]. Expert Systems with Applications, 2026. （SCI一区TOP, 国际顶级期刊，IF=8.6, JCR-Q1）[[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0957417426034032)
+* Qiu Z, Xiang Y, Chen L*, et al. FocusFormer: Progressive Focus Attention for Camouflaged Object Detection[J]. Expert Systems with Applications, 2026. （SCI一区TOP, 国际顶级期刊，IF=9.4, JCR-Q1）[[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0957417426034032)
 * Chen L, Liu Y, Qiu Z*, et al. Text-IRSTD: Leveraging Fuzzy Text to Promote Infrared Small Target Detection in Complex Scenes[J]. IEEE Transactions on Geoscience and Remote Sensing, 2026. （SCI一区TOP, 国际顶级期刊，IF=8.6, JCR-Q1）[[Paper]](https://ieeexplore.ieee.org/document/11667722)
 * Chen L., Liu H., Qiu Z*., et al., "A high-quality data augmentation method for infrared small target detection," IEEE Transactions on Geoscience and Remote Sensing, 2026. （SCI 一区TOP, IF=8.6, JCR-Q1）[[Paper]](https://ieeexplore.ieee.org/document/11363635)
 * Wu J, Luo C, Qiu Z.*, et al. "DFINet: Dynamic feedback iterative network for infrared small target detection", Pattern Recognition, 2026. （SCI 一区TOP，IF=7.6, JCR-Q1）[[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0031320325006181) [[Code]](https://github.com/ActCVLab/DFINet)
